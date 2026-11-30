@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -62,7 +65,7 @@ jobs:
       - name: Juntar archivos
         run: |
           mkdir -p salida
-          cp android/app/build/outputs/apk/debug/app-debug.apk salida/Corest-Operacion-${{ github.run_number }}.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk salida/Corest-Operacion.apk
           if [ -f android/app/build/outputs/apk/release/app-release.apk ]; then
             cp android/app/build/outputs/apk/release/app-release.apk salida/Corest-Operacion-firmada-${{ github.run_number }}.apk
             cp android/app/build/outputs/bundle/release/app-release.aab salida/Corest-Operacion-${{ github.run_number }}.aab
@@ -72,3 +75,14 @@ jobs:
         with:
           name: Corest-Operacion-APK-${{ github.run_number }}
           path: salida/
+
+      - name: Publicar versión con el APK (Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.0.${{ github.run_number }}"
+          gh release create "$TAG" salida/* \
+            --repo "${{ github.repository }}" \
+            --title "Corest Operación $TAG" \
+            --notes "App Android de la Plataforma de Operación Corest. Descarga Corest-Operacion.apk e instálalo en el celular." \
+            --latest
