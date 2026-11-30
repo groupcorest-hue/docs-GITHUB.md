@@ -1,0 +1,23 @@
+{
+  "appId": "pe.corest.operacion",
+  "appName": "Corest Operación",
+  "webDir": "www",
+  "server": {
+    "url": "https://script.google.com/macros/s/AKfycbx9nOng-QLKO2l3g_tTUTFvbaqbCHKFQeV3sq3By0hgyfCtOrsoBO7YhKmiYJwc2FPiOg/exec",
+    "cleartext": false,
+    "allowNavigation": [
+      "script.google.com",
+      "*.googleusercontent.com",
+      "accounts.google.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "drive.google.com",
+      "lh3.googleusercontent.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
