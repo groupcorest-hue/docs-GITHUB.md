@@ -1,7 +1,7 @@
 // Service worker de la app "Corest Operación".
 // Guarda la pantalla de carga y los íconos para que abra al instante y avise si no hay internet.
 // El sistema (Google Apps Script) siempre se carga en línea con los datos actualizados.
-var VERSION = 'corest-app-v1';
+var VERSION = 'corest-app-v2';
 var ARCHIVOS = [
   './', './index.html', './config.js', './manifest.webmanifest',
   './iconos/icono-192.png', './iconos/icono-512.png', './iconos/logo-splash.png', './iconos/apple-touch-icon.png'
