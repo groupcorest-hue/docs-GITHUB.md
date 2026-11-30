@@ -1,7 +1,14 @@
-# Corest Operación – App Android
+# Corest · App de Registro de Producción
 
-App que abre la Plataforma de Operación Corest (Apps Script) a pantalla completa, con cámara para las fotos de balanza.
+App instalable (Android y iPhone) de la Plataforma de Operación Corest, igual que las demás apps de los sistemas.
 
-- URL de la plataforma: `capacitor.config.json` → `server.url`
-- Compilar: pestaña **Actions** → **Compilar App Android** → **Run workflow**
-- Descargar: entrar a la ejecución terminada → sección **Artifacts** → `Corest-Operacion-APK-N`
+**Link de la app:** https://groupcorest-hue.github.io/docs-GITHUB.md/
+
+## Instalar
+- **Android (Chrome):** abrir el link → botón **Instalar** del aviso, o menú ⋮ → **Instalar app / Agregar a pantalla de inicio**.
+- **iPhone (Safari):** abrir el link → **Compartir** → **Agregar a pantalla de inicio**.
+
+## Configuración
+Solo `config.js` → `URL_APP` (URL `/exec` de Apps Script).
+
+La versión APK anterior (Capacitor) quedó guardada en la rama `apk-android`.
