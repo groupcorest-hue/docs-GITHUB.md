@@ -11,8 +11,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="Corest">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" type="image/png" sizes="32x32" href="iconos/favicon-32.png">
-  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="iconos/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png?v=2">
   <script src="config.js"></script>
   <style>
     *{ box-sizing:border-box; }
@@ -44,7 +44,7 @@
 
   <!-- Pantalla de carga -->
   <div class="capa" id="capa-carga">
-    <img src="iconos/logo-splash.png" alt="Corest">
+    <img src="iconos/logo-splash.png?v=2" alt="Corest">
     <div class="t1">REGISTRO DE PRODUCCIÓN</div>
     <div class="spinner"></div>
     <div class="t2" id="txt-carga">Conectando con el sistema...</div>
@@ -52,7 +52,7 @@
 
   <!-- Problema al cargar / sin internet -->
   <div class="capa oculta oculto" id="capa-error">
-    <img src="iconos/logo-splash.png" alt="Corest">
+    <img src="iconos/logo-splash.png?v=2" alt="Corest">
     <div class="t1" id="err-titulo">NO SE PUDO ABRIR EL SISTEMA</div>
     <div class="t2" id="err-texto">Revisa tu conexión a internet e inténtalo de nuevo.</div>
     <button class="btn btn-p" onclick="cargarSistema()">Reintentar</button>
@@ -61,7 +61,7 @@
 
   <!-- Aviso para instalar la app -->
   <div id="aviso-instalar" class="oculto">
-    <img src="iconos/icono-192.png" alt="">
+    <img src="iconos/icono-192.png?v=2" alt="">
     <div class="txt" id="aviso-txt"><b>Instala la app</b><br>Tendrás el ícono de Corest en tu celular.</div>
     <button id="btn-instalar" class="oculto">Instalar</button>
     <button id="btn-cerrar-aviso" aria-label="Cerrar">×</button>
